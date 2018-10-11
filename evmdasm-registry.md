@@ -34,3 +34,28 @@ list_of_all_instructions = registry.INSTRUCTIONS
 list_of_gas_heavy_instructions = [i for i in registry.INSTRUCTIONS if i.gas > 500]
 
 ```
+
+#### creating a custom registry
+
+```python
+
+class MyInstruction(instructions.Instruction):
+
+    def __init__(self, opcode, name, length_of_operand=0, description=None, args=None, returns=None, gas=-1,
+                 category=None, pops=None, pushes=None, fork=None):
+        super().__init__(opcode=opcode, name=name,
+                         length_of_operand=length_of_operand,
+                         description=description,
+                         args=args, returns=returns,
+                         gas=gas, category=category,
+                         pops=pops, pushes=pushes, fork=fork)
+
+        # additional attribs
+        self.annotations = []
+        self.xrefs = set([])
+        self.jumpto = None
+        self.basicblock = None
+
+# create registry instance based on MyInstruction()
+registry = registry.InstructionRegistry(instructions=registry.INSTRUCTIONS, _template_cls=MyInstruction)
+```
