@@ -24,6 +24,6 @@ print(evm_bytecode == evminstructions.assemble().as_hexstring)  # assemble the i
 ```python
 
 instructions = evmdasm.EvmInstructions(instructions=[evmdasm.registry.create_instruction(name="PUSH2")])
-print(instructions.assemble().as_hexstr)
+print(instructions.assemble().as_hexstring)
 
 ```
