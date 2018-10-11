@@ -3,6 +3,28 @@
 #### usage
 ```
 #> python3 -m evmdasm --help
+
+Usage: __main__.py [options]
+
+Options:
+  -h, --help            show this help message and exit
+  -v VERBOSITY, --verbosity=VERBOSITY
+                        available loglevels:
+                        critical,fatal,error,warning,warn,info,debug,notset
+                        [default: critical]
+  -g GENERATOR, --generator=GENERATOR
+                        select generator (default: DistrCategory)
+  -d, --disassemble     show disassembly
+  -c COUNT, --count=COUNT
+                        number of evmcodes to generate
+  -m MIN_GAS, --min-gas=MIN_GAS
+                        generate instructions consuming at least this amount
+                        of gas
+  -l LENGTH, --length=LENGTH
+                        instructions per generated code
+  -s, --stats           show statistics
+  -b, --balance         balance the stack
+
 ```
 
 #### disassemble
