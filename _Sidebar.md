@@ -5,7 +5,8 @@
 * [Installation & Setup](https://github.com/tintinweb/evmdasm/wiki/Installation-and-Setup)
 * [Cmdline-Utility](https://github.com/tintinweb/evmdasm/wiki/cmdlineutility)
 * [Library](https://github.com/tintinweb/evmdasm/wiki/evmdasm)
-  * [Compiler](https://github.com/tintinweb/evmdasm/wiki/evmdasm-xxx)
+  * [instruction registry](https://github.com/tintinweb/evmdasm/wiki/evmdasm-registry)
+  * [disassembler](https://github.com/tintinweb/evmdasm/wiki/evmdasm-disassembler)
 * [HowTo](https://github.com/tintinweb/evmdasm/wiki/howto)
 
 
