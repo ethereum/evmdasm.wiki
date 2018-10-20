@@ -1,6 +1,26 @@
 ## EvmProgram - assembler interface
 
-Easily compile and manipulate evm bytecode using the `EvmProgram` interface
+Easily compile and manipulate evm bytecode using the `EvmProgram` interface. There's two ways to add instructions. Either via high-level abstractions that automatically push the args on the stack or the low level interface.
+
+#### high-level interface
+
+```python
+p = EvmProgram()
+p.push(<data>)  # will create matching PUSHx instructions
+p.call(arg1,arg2,arg2,...)  # will push the args to stack and then create a CALL instruction
+```
+
+#### low-level interface
+
+```python
+p = EvmProgram()
+p.op("PUSH1")  # does not set the operand
+p.op("JUMPDEST")
+p.op("JUMPDEST").op("JUMPDEST").op("JUMPDEST")
+
+p._program[0].operand = "1"  # set the operand of the first instruction (PUSH1)
+```
+
 
 ```python
 
