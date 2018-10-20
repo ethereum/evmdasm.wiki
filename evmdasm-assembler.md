@@ -12,7 +12,10 @@ p.push(0xc0fefe)
 #call.args: T.Gas("gas"), T.Address("address"), T.CallValue("value"), T.MemOffset("inOffset"), T.Length("inSize"), T.MemOffset("retOffset"), T.Length("retSize")
 p.call(1,2,3,4,5,6,7)
 
-# assemble the program --> EvmBytecode()
+# access and manipulate instructions
+p._program  # EvmInstructions([ Instruction(name=PUSH, ...), ...])
+
+# assemble the program --> EvmBytecode() 
 assembled = p.assemble()
 
 # print as hexstring
