@@ -1,6 +1,6 @@
 ## EvmProgram - assembler interface
 
-Easily compile and manipulate evm bytecode using the `EvmProgram` interface. There's two ways to add instructions. Either via high-level abstractions that automatically push the args on the stack or the low level interface.
+Easily compile and manipulate evm bytecode using the `EvmProgram` interface. There's two ways to add instructions. Either via high-level abstractions that automatically pushes call args on the stack or the low level interface.
 
 #### high-level interface
 
