@@ -15,14 +15,14 @@ p.call(1,2,3,4,5,6,7)
 # access and manipulate instructions
 p._program  # EvmInstructions([ Instruction(name=PUSH, ...), ...])
 
-# assemble the program --> EvmBytecode() 
-assembled = p.assemble()
+# assemble the program 
+assembled = p.assemble()  # EvmBytecode() 
 
 # print as hexstring
 assembled.as_hexstring  # "60016101015b62c0fefe6001600260036004600560066007f1"
 
-# disassemble the the bytecode --> EvmInstructions()
-disassembled = assembled.disassemble()
+# disassemble the the bytecode
+disassembled = assembled.disassemble()   #  EvmInstructions([Instruction, ...])
 
 # print the listing
 disassembled.as_string
