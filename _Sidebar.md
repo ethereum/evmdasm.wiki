@@ -7,6 +7,7 @@
 * [Library](https://github.com/tintinweb/evmdasm/wiki/evmdasm)
   * [instruction registry](https://github.com/tintinweb/evmdasm/wiki/evmdasm-registry)
   * [disassembler](https://github.com/tintinweb/evmdasm/wiki/evmdasm-disassembler)
+  * [assembler](https://github.com/tintinweb/evmdasm/wiki/evmdasm-assembler)
 * [HowTo](https://github.com/tintinweb/evmdasm/wiki/howto)
 
 
